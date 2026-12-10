@@ -1,0 +1,85 @@
+*{margin: 0;padding: 0;text-decoration: none;list-style-type: none;scroll-behavior: smooth;}
+body{font-family: 'Pretendard';}
+
+/* 헤더와 네비게이션 */
+header{width: 100%;height: 70px;background: #FF5B00;position: fixed;z-index: 1;}
+nav{width: 1000px;margin: auto;display: flex;justify-content: space-between;}
+nav img{object-fit: contain;padding-top: 16px;}
+nav ul{width: 500px;display: flex;padding-top: 24px;}
+nav ul li{font-weight: 500;font-size: 16px;letter-spacing: -4%;color: #ffffff;transition: 0.3s;}
+nav ul li:hover{color: #000000;text-shadow: 0px 0px 6px #ffffff;transition: 0.3s;}
+nav ul li.bar{display: block;font-weight: 100;width: 42px;text-align: center;}
+
+/* 콘텐츠0 : 메인이미지 */
+.cont0{width: 100%;height: 599px;position: relative;overflow: hidden;}
+.cont0 ul{width: 100%;height: 1797px;position: absolute;transition: 2s;}
+.cont0 ul li{width: 100%;height: 599px;background-size: cover;background-position-y: top;background-position-x: center;}
+.cont0 ul li.s1{background-image: url(img/main_mask1.png);}
+.cont0 ul li.s2{background-image: url(img/main_mask2.png);}
+.cont0 ul li.s3{background-image: url(img/main_mask3.png);}
+.cont0 .wrap{width: 1000px;height: 100%;position: absolute;transform: translateX(-50%);left: 50%;}
+.cont0 .tit01{font-weight: 100;font-size: 120px;letter-spacing: -10%;line-height: 129px;color: #FF5B00;position: absolute;top: 170px;left: 474px;}
+.cont0 .tit02{font-weight: 300;font-size: 20px;letter-spacing: 50%;background: #FF5B00;color: #ffffff;padding: 5px 11px;position: absolute;top: 442px;left: 482px;}
+
+/* 콘텐츠1 : 디터람스소개 */
+.cont1{width: 100%;height: 1016px;}
+.cont1 .wrap{width: 1000px;height: 100%;margin: auto;position: relative;background-image: url(img/cont0_bg.png);background-repeat: no-repeat;background-position-y: 78.12px;}
+.cont1 .wrap ul{width: 445px;height: 100%;margin-top: 94.56px;}
+
+.txt1, .txt2, .txt3{color: #000000;letter-spacing: -4%;}
+.txt4{color: #666;letter-spacing: -4%;}
+.txt1, .txt2{font-weight: 200;}
+.txt2 span, .txt3, .txt4{font-weight: 400;}
+
+.cont1 .wrap ul li.txt1{font-size: 36px;padding-top: 26.6px;}
+.cont1 .wrap ul li.txt2{font-size: 36px;padding-top: 3px;}
+.cont1 .wrap ul li.txt2 span{font-size: 20px;}
+.cont1 .wrap ul li.txt3{font-size: 18px;line-height: 36px;padding-top: 27px;}
+.cont1 .wrap ul li.txt4{font-size: 14px;padding-top: 25.2px;}
+
+/* 콘텐츠2 : 디터람스가 디자인한 제품 5개 */
+.prod1, .prod2, .prod3, .prod4, .prod5{width: 100%;height: 653px;background-position: center;background-size: cover;background-repeat: no-repeat;background-attachment: fixed;}
+.cont2 .prod1{background-image: url(img/cont1_mask.png);}
+.cont2 .prod2{background-image: url(img/cont2_mask.png);}
+.cont2 .prod3{background-image: url(img/cont3_mask.png);}
+.cont2 .prod4{background-image: url(img/cont4_mask.png);}
+.cont2 .prod5{background-image: url(img/cont5_mask.png);}
+
+.p_wrap{width: 1000px;height: 653px;margin: auto;position: relative;}
+.cont2 .prod1 .p_wrap img{position: absolute;right: 10px;top: 92px;}
+.cont2 .prod2 .p_wrap img{position: absolute;left: 0px;top: 96px;}
+.cont2 .prod3 .p_wrap img{position: absolute;right: -55px;top: 85px;}
+.cont2 .prod4 .p_wrap img{position: absolute;right: 17px;top: 153px;}
+.cont2 .prod5 .p_wrap img{position: absolute;left: 57px;top: 50px;}
+
+.cont2 .prod1 .p_wrap ul{position: absolute;left: 34px;top: 245px;color: #ffffff;}
+.cont2 .prod2 .p_wrap ul{position: absolute;right: 52px;top: 187px;color: #FF5B00;}
+.cont2 .prod3 .p_wrap ul{position: absolute;left: 34px;top: 245px;color: #ffffff;}
+.cont2 .prod4 .p_wrap ul{position: absolute;left: 30px;top: 247px;color: #FF5B00;}
+.cont2 .prod5 .p_wrap ul{position: absolute;right: 52px;top: 245px;color: #ffffff;}
+
+.l_txt1, .r_txt1{font-weight: 200;font-size: 80px;letter-spacing: -4%;line-height: 95px;}
+.l_txt2, .r_txt2{font-weight: 600;font-size: 20px;letter-spacing: -4%;line-height: 24px;padding-top: 3px;}
+.l_txt3, .r_txt3{font-weight: 600;font-size: 20px;letter-spacing: -4%;line-height: 24px;padding-top: 10px;}
+
+.l_txt1, .l_txt2, .l_txt3{text-align: left;}
+.r_txt1, .r_txt2, .r_txt3{text-align: right;}
+
+/* 콘텐츠3 : 좋은 디자인을 위한 10가지 원칙 */
+.cont3 .gd_head{width: 100%;background-image: url(img/10principles_top.png);background-repeat: no-repeat;background-size: cover;height: 572px;background-position-y: bottom;background-position-x: center;}
+.cont3 .gd_tit{width: 1000px;margin: auto;padding-top: 50px;}
+
+.cont3 .gd_tit ul li.txt1{font-weight: 600;color: #FF5B00;font-size: 55px;letter-spacing: -5%;text-align: center;}
+.cont3 .gd_tit ul li.txt1 span{font-weight: 400;}
+.cont3 .gd_tit ul li.txt2{font-weight: 600;color: #FF5B00;font-size: 23px;letter-spacing: -5%;text-align: center;padding-top: 8px;}
+
+.cont3 .wrap{width: 1000px;margin: auto;padding-top: 85px;padding-bottom: 85px;}
+.cont3 .wrap .gd{width: 1000px;height: 185px;display: flex;padding-top: 22px;}
+.cont3 .wrap .gd .e_tit{font-weight: 200;font-size: 40px;line-height: 44px;letter-spacing: -5%;background: #FF5B00;color: #ffffff;padding: 11px 10px 0px 13px;width: 328px;height: 185px;}
+.cont3 .wrap .gd .e_tit span{font-weight: 600;}
+.cont3 .wrap .gd .k_tit{font-weight: 600;font-size: 22px;line-height: 26px;letter-spacing: -5%;color: #000000;padding: 11px 19px 0px 32px;width: 270px;height: 185px;border-right: 1px solid #CCCCCC;}
+.cont3 .wrap .gd .k_txt{font-weight: 300;font-size: 20px;line-height: 30px;letter-spacing: -5%;color: #000000;padding: 11px 0px 0px 22px;width: 402px;height: 185px;}
+
+/* 하단 footer */
+footer{width: 100%;height: 286px;background: #afafaf;text-align: center;}
+footer img{margin-top: 111px;}
